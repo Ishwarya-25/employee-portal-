@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Leave Management Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Employee Leave Management Portal</h1>
+
+    <div class="form-container">
+        <h2>Apply Leave</h2>
+
+        <form id="leaveForm">
+
+            <input type="text" id="empName" placeholder="Employee Name" required>
+
+            <input type="text" id="empId" placeholder="Employee ID" required>
+
+            <input type="text" id="department" placeholder="Department" required>
+
+            <select id="leaveType" required>
+                <option value="">Select Leave Type</option>
+                <option>Casual Leave</option>
+                <option>Sick Leave</option>
+                <option>Earned Leave</option>
+            </select>
+
+            <label>Start Date</label>
+            <input type="date" id="startDate" required>
+
+            <label>End Date</label>
+            <input type="date" id="endDate" required>
+
+            <textarea id="reason" placeholder="Reason" required></textarea>
+
+            <button type="submit">Submit Leave Request</button>
+        </form>
+    </div>
+
+    <div class="dashboard">
+        <h2>Leave Requests</h2>
+
+        <table>
+            <thead>
+            <tr>
+                <th>Request ID</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Leave Type</th>
+                <th>Dates</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+            </thead>
+
+            <tbody id="leaveTable">
+            </tbody>
+
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
